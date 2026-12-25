@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pia: Piano Coach</title>
+  <meta name="description" content="A personal piano coach: falling-note lessons, Wait Mode, hands separate, streaks and your own MIDI songs. Works on phones, tablets and computers.">
+  <meta name="theme-color" content="#1b1525">
+  <meta name="color-scheme" content="dark light">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Pia">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="preload" href="fonts/lexend.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <noscript><p style="padding:24px;font:16px system-ui,sans-serif;color:#f4efe3">This app needs JavaScript to run.</p></noscript>
+  <div id="app"><div class="splash" aria-hidden="true"><svg viewBox="0 0 32 32" width="64" height="64"><rect x="6" y="5" width="20" height="25" rx="4.5" fill="#f4efe3"/><rect x="9.5" y="1.5" width="13" height="12" rx="2.5" fill="#0b0710" stroke="rgba(244,239,227,.45)"/><circle cx="12.6" cy="20" r="1.7" fill="#1b1525"/><circle cx="19.4" cy="20" r="1.7" fill="#1b1525"/><path d="M13 24.4q3 2.4 6 0" fill="none" stroke="#1b1525" stroke-width="1.5" stroke-linecap="round"/></svg></div></div>
+  <div id="modals"></div>
+  <div id="toasts" aria-live="polite"></div>
+
+  <script defer src="js/util.js"></script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/music.js"></script>
+  <script defer src="js/fingering.js"></script>
+  <script defer src="js/songs.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/engine.js"></script>
+  <script defer src="js/keyboard.js"></script>
+  <script defer src="js/stage.js"></script>
+  <script defer src="js/input.js"></script>
+  <script defer src="js/mic.js"></script>
+  <script defer src="js/midi-import.js"></script>
+  <script defer src="js/coach.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/mic-check.js"></script>
+  <script defer src="js/audio-check.js"></script>
+  <script defer src="js/practice.js"></script>
+  <script defer src="js/screens-a.js"></script>
+  <script defer src="js/screens-b.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
